@@ -102,7 +102,6 @@ def draw_charts(rows):
 
 def main():
     rows = load_data("data/source.csv")
-
     report = make_report(rows)
     print(report)
     with open("results/answers.txt", "w", encoding="utf-8") as file:
