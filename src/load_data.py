@@ -1,6 +1,5 @@
 import csv
 
-
 def load_data(path):
     rows = []
     with open(path, encoding="utf-8") as file:
